@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تولدت مبارک، محدثه ✦</title>
+  <meta name="description" content="تبریک اختصاصی تولد محدثه — نامه‌ای برای تو و پیام‌هایی از دوستان." />
+
+  <!-- Google Fonts Fallback (Amiri & Vazirmatn) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Vazirmatn:wght@200;300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="birthday.css" />
+</head>
+<body class="birthday-page has-entered">
+  <!-- Shared Starry Persian Night & Floating Embers Canvas -->
+  <canvas id="nightCanvas" aria-hidden="true"></canvas>
+
+  <!-- Arrival Dawn Veil (Smoothly dissolves from the portal transition) -->
+  <div id="arrivalVeil" class="arrival-veil" aria-hidden="true"></div>
+
+  <!-- Shared Persistent Background Music (Hans Zimmer — Time) -->
+  <audio id="ambientAudio" autoplay loop preload="auto">
+    <source src="assets/audio/Time.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Subtle Return Navigation -->
+  <nav class="birthday-top-nav" aria-label="بازگشت">
+    <a id="backToStartLink" href="index.html?skipEntry=1" class="back-pill">
+      <span class="back-arrow" aria-hidden="true">→</span>
+      <span>صفحه‌ی آغازین</span>
+    </a>
+  </nav>
+
+  <main class="birthday-main">
+    <!-- =======================================================
+         ۱. تبریک اختصاصی تولد (Initial Birthday Greeting)
+    ======================================================== -->
+    <header id="birthdayHero" class="bday-hero">
+      <div class="bday-hero-halo" aria-hidden="true"></div>
+
+      <!-- Subtle Celestial Shamsa Backdrop -->
+      <svg class="bday-celestial-svg" viewBox="0 0 560 560" fill="none" aria-hidden="true">
+        <circle cx="280" cy="280" r="256" stroke="#E2B86B" stroke-width="0.65" stroke-dasharray="3 9" opacity="0.34" />
+        <circle cx="280" cy="280" r="206" stroke="#E2B86B" stroke-width="0.6" opacity="0.22" />
+        <polygon
+          points="280,44 316,204 476,280 316,356 280,516 244,356 84,280 244,204"
+          stroke="#E2B86B"
+          stroke-width="0.7"
+          opacity="0.24"
+        />
+        <polygon
+          points="280,44 316,204 476,280 316,356 280,516 244,356 84,280 244,204"
+          transform="rotate(45 280 280)"
+          stroke="#F5DA97"
+          stroke-width="0.6"
+          opacity="0.16"
+        />
+      </svg>
+
+      <div class="container bday-hero-inner">
+        <div class="bday-eyebrow bday-stagger" style="--stagger: 0.2s;">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>امشب، به نامِ تو</span>
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+        </div>
+
+        <h1 class="bday-title bday-stagger" style="--stagger: 0.42s;">
+          <span class="bday-title-prefix">تولدت مبارک،</span>
+          <span class="bday-title-name">محدثه</span>
+        </h1>
+
+        <div class="poetic-crest bday-stagger" style="--stagger: 0.62s;" aria-hidden="true">
+          <span class="crest-line"></span>
+          <svg class="crest-star" viewBox="0 0 28 28" fill="none">
+            <path
+              d="M14 2L16.8 11.2L26 14L16.8 16.8L14 26L11.2 16.8L2 14L11.2 11.2L14 2Z"
+              stroke="#F5DA97"
+              stroke-width="0.95"
+              fill="rgba(245, 218, 151, 0.22)"
+            />
+          </svg>
+          <span class="crest-line"></span>
+        </div>
+
+        <p class="bday-greeting-lead bday-stagger" style="--stagger: 0.8s;">
+          یک سالِ تازه آغاز شد؛ نه فقط برای ورق زدنِ تقویم، بلکه برای ساختنِ لحظه‌هایی که دلت با یادآوری‌شان روشن شود. امشب، این فضا تنها به افتخارِ حضورِ گرم و بی‌تکرارِ تو روشن مانده است.
+        </p>
+
+        <a href="#letterSection" class="bday-scroll-cue bday-stagger" style="--stagger: 1.05s;" aria-label="رفتن به نامه‌ی تولد">
+          <span class="bday-scroll-text">داستان هنوز تمام نشده... پایین‌تر را ببین</span>
+          <span class="bday-scroll-indicator" aria-hidden="true">
+            <span class="bday-scroll-line"></span>
+            <svg class="bday-scroll-chevron" viewBox="0 0 20 12" fill="none">
+              <path d="M2 2L10 10L18 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <!-- =======================================================
+         ۲. نامه‌ی تعاملی تولد (Interactive 3D Envelope & Unfolding Letter)
+    ======================================================== -->
+    <section id="letterSection" class="section letter-section" aria-label="نامه‌ی تولد">
+      <div class="container letter-container">
+        <div class="section-header reveal-on-scroll">
+          <div class="poetic-crest" aria-hidden="true">
+            <span class="crest-line"></span>
+            <svg class="crest-star" viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="14" r="3" fill="#E2B86B" />
+              <circle cx="14" cy="14" r="8" stroke="#E2B86B" stroke-width="0.8" opacity="0.65" />
+            </svg>
+            <span class="crest-line"></span>
+          </div>
+          <h2 class="section-title">نامه‌ای که برای تو کنار گذاشته شده</h2>
+          <p id="envelopeInstruction" class="letter-subtitle">
+            بر مُهرِ طلایی لمس کن تا پاکت گشوده شود
+          </p>
+        </div>
+
+        <div class="envelope-stage reveal-on-scroll">
+          <div class="envelope-ambient-light" aria-hidden="true"></div>
+
+          <!-- 3D Tactile Envelope Wrapper -->
+          <div
+            id="envelopeWrapper"
+            class="envelope-wrapper"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            aria-controls="unfoldedLetter"
+            aria-label="گشودن پاکت نامه تولد"
+          >
+            <div class="envelope-body">
+              <!-- Back Interior of Envelope -->
+              <div class="envelope-back"></div>
+
+              <!-- Emerging Inner Letter Preview Sheet (slides up on open) -->
+              <div class="envelope-sheet-peek" aria-hidden="true">
+                <div class="peek-lines">
+                  <span class="peek-crest">✦</span>
+                  <span class="peek-line short"></span>
+                  <span class="peek-line"></span>
+                  <span class="peek-line medium"></span>
+                </div>
+              </div>
+
+              <!-- Side & Bottom Folds (Realistic Depth & Shadows) -->
+              <div class="envelope-fold-left" aria-hidden="true"></div>
+              <div class="envelope-fold-right" aria-hidden="true"></div>
+              <div class="envelope-fold-bottom" aria-hidden="true"></div>
+
+              <!-- 3D Hinged Top Flap -->
+              <div class="envelope-flap-top" aria-hidden="true">
+                <div class="flap-gold-edge"></div>
+              </div>
+
+              <!-- Embossed Antique Gold Wax Seal -->
+              <div class="wax-seal" aria-hidden="true">
+                <span class="wax-seal-ring"></span>
+                <span class="wax-seal-monogram">م</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Unfolded Physical Letter Paper -->
+          <article id="unfoldedLetter" class="unfolded-letter" aria-hidden="true">
+            <div class="letter-paper">
+              <div class="letter-paper-corner lp-tr" aria-hidden="true"></div>
+              <div class="letter-paper-corner lp-tl" aria-hidden="true"></div>
+              <div class="letter-paper-corner lp-br" aria-hidden="true"></div>
+              <div class="letter-paper-corner lp-bl" aria-hidden="true"></div>
+
+              <div class="letter-fold-crease" aria-hidden="true"></div>
+
+              <header class="letter-header">
+                <span class="letter-seal-mark" aria-hidden="true">✦</span>
+                <p class="letter-salutation">محدثه‌ی عزیز،</p>
+              </header>
+
+              <div class="letter-content">
+                <p>
+                  یک چیزِ دیگر هم اینجا منتظرِ توست...
+                </p>
+                <p>
+                  چند کلمه‌ی صمیمی و واقعی از آدم‌هایی که کنارشان لبخند زده‌ای، با آن‌ها مسیرهایی را گذرانده‌ای و دنیای تو را کمی خاص‌تر و روشن‌تر می‌کنند. هرکدام گوشه‌ای از دل‌شان را برای امشب نوشته‌اند.
+                </p>
+              </div>
+
+              <footer class="letter-footer">
+                <button
+                  type="button"
+                  id="revealFriendsBtn"
+                  class="glass-btn letter-cta-btn"
+                  aria-controls="friendsSection"
+                  aria-expanded="false"
+                >
+                  <span class="btn-glow" aria-hidden="true"></span>
+                  <span class="btn-dot" aria-hidden="true"></span>
+                  <span class="btn-label">دیدنِ پیامِ دوستان</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         ۳. پیام‌های دوستان (Interactive Layered Glassmorphism Carousel)
+    ======================================================== -->
+    <section
+      id="friendsSection"
+      class="section friends-section is-collapsed"
+      aria-label="پیام‌های دوستان"
+      aria-hidden="true"
+    >
+      <div class="container">
+        <div class="section-header">
+          <div class="poetic-crest" aria-hidden="true">
+            <span class="crest-line"></span>
+            <svg class="crest-star" viewBox="0 0 28 28" fill="none">
+              <path
+                d="M14 3L16.3 11.7L25 14L16.3 16.3L14 25L11.7 16.3L3 14L11.7 11.7L14 3Z"
+                stroke="#E2B86B"
+                stroke-width="0.9"
+              />
+            </svg>
+            <span class="crest-line"></span>
+          </div>
+          <h2 class="section-title">کلماتی از کسانی که برایت می‌درخشند</h2>
+          <p class="friends-subtitle">با فلش‌ها یا کشیدنِ کارت‌ها، پیامِ هر دوست را ورق بزن</p>
+        </div>
+
+        <!-- Modular Carousel Mount -->
+        <div
+          id="friendsCarousel"
+          class="friends-carousel"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="کارت‌های پیام دوستان"
+          tabindex="0"
+        >
+          <div id="carouselStage" class="carousel-stage">
+            <!-- Dynamically populated by js/friends-carousel.js from data/friends-messages.js -->
+          </div>
+
+          <div class="carousel-controls">
+            <button
+              type="button"
+              id="carouselPrevBtn"
+              class="carousel-nav-btn"
+              aria-label="پیام قبلی"
+            >
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <div class="carousel-meta">
+              <div id="carouselDots" class="carousel-dots" role="tablist" aria-label="انتخاب پیام"></div>
+              <span id="carouselCounter" class="carousel-counter" aria-live="polite"></span>
+            </div>
+
+            <button
+              type="button"
+              id="carouselNextBtn"
+              class="carousel-nav-btn"
+              aria-label="پیام بعدی"
+            >
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         ۴. امضای اختصاصی سازنده (Golden Shrek Star Constellation Outline)
+    ======================================================== -->
+    <section id="creatorSignature" class="section creator-signature-section" aria-label="سازنده سایت">
+      <div class="container creator-signature-inner">
+        <div
+          id="shrekStarStage"
+          class="shrek-star-stage"
+          role="button"
+          tabindex="0"
+          aria-label="امضای ستاره‌ای سازنده سایت — برای پخش دوباره‌ی انیمیشن لمس کنید"
+          title="برای پخش دوباره‌ی رسم ستاره لمس کن"
+        >
+          <div class="creator-aura" aria-hidden="true"></div>
+          <div id="creatorSpark" class="creator-spark" aria-hidden="true"></div>
+
+          <svg
+            id="shrekStarSvg"
+            class="shrek-star-svg"
+            viewBox="0 0 520 520"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="shrekGoldPrimary" x1="15%" y1="10%" x2="85%" y2="90%">
+                <stop offset="0%" stop-color="#FFF5D8" />
+                <stop offset="42%" stop-color="#F5DA97" />
+                <stop offset="78%" stop-color="#D4AF37" />
+                <stop offset="100%" stop-color="#E2B86B" />
+              </linearGradient>
+              <linearGradient id="shrekGoldSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F5DA97" stop-opacity="0.72" />
+                <stop offset="100%" stop-color="#C89F45" stop-opacity="0.34" />
+              </linearGradient>
+              <radialGradient id="shrekInnerGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#F5DA97" stop-opacity="0.16" />
+                <stop offset="65%" stop-color="#D4AF37" stop-opacity="0.04" />
+                <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <circle class="sig-glow-disc" cx="260" cy="262" r="144" fill="url(#shrekInnerGlow)" />
+
+            <g class="sig-star-group">
+              <path
+                class="sig-draw-path sig-star-main"
+                d="M 260 14 L 347 142 L 496 185 L 401 308 L 406 463 L 260 410 L 114 463 L 119 308 L 24 185 L 173 142 Z"
+                stroke="url(#shrekGoldPrimary)"
+                stroke-width="2.2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              />
+              <path
+                class="sig-draw-path sig-star-inner"
+                d="M 260 32 L 341 150 L 479 191 L 391 305 L 395 448 L 260 400 L 125 448 L 129 305 L 41 191 L 179 150 Z"
+                stroke="url(#shrekGoldSoft)"
+                stroke-width="0.95"
+                stroke-linejoin="round"
+              />
+              <circle
+                class="sig-draw-path sig-star-orbit"
+                cx="260"
+                cy="262"
+                r="134"
+                stroke="url(#shrekGoldSoft)"
+                stroke-width="0.85"
+              />
+              <g class="sig-star-dots">
+                <circle cx="260" cy="14" r="3.4" fill="#FFF5D8" />
+                <circle cx="496" cy="185" r="3" fill="#F5DA97" />
+                <circle cx="406" cy="463" r="3" fill="#F5DA97" />
+                <circle cx="114" cy="463" r="3" fill="#F5DA97" />
+                <circle cx="24" cy="185" r="3" fill="#F5DA97" />
+              </g>
+            </g>
+
+            <g class="sig-shrek-group" transform="translate(154, 152) scale(0.52)" stroke-linecap="round" stroke-linejoin="round">
+              <path class="sig-draw-path sig-shrek-contour" d="M 80 82 C 96 52, 126 24, 166 22 C 194 21, 214 38, 220 56" stroke="url(#shrekGoldPrimary)" stroke-width="3.6" />
+              <path class="sig-draw-path sig-shrek-ears" d="M 80 82 C 70 77, 62 68, 54 72 C 49 76, 51 94, 58 102 C 64 105, 68 102, 71 99" stroke="url(#shrekGoldPrimary)" stroke-width="3.4" />
+              <path class="sig-draw-path sig-shrek-ears" d="M 55 78 C 54 85, 56 93, 61 95" stroke="#F5DA97" stroke-width="2.1" />
+              <path class="sig-draw-path sig-shrek-ears" d="M 205 88 C 214 78, 215 62, 217 53 C 221 44, 234 45, 241 58 C 247 70, 241 83, 229 84 C 221 85, 214 91, 204 103" stroke="url(#shrekGoldPrimary)" stroke-width="3.6" />
+              <path class="sig-draw-path sig-shrek-ears" d="M 223 54 C 231 55, 236 66, 232 75 C 228 79, 221 75, 221 66 C 221 60, 222 56, 223 54 Z" stroke="#F5DA97" stroke-width="2.3" fill="rgba(9, 14, 26, 0.55)" />
+              <path class="sig-draw-path sig-shrek-contour" d="M 67 104 C 63 116, 66 128, 72 138 C 68 156, 69 178, 80 198 C 90 218, 99 242, 114 266 C 128 286, 158 299, 194 299 C 226 299, 256 278, 282 242" stroke="url(#shrekGoldPrimary)" stroke-width="3.6" />
+              <path class="sig-draw-path sig-shrek-contour" d="M 240 82 C 254 108, 278 136, 314 166" stroke="url(#shrekGoldPrimary)" stroke-width="3.5" />
+              <path class="sig-draw-path sig-shrek-face" d="M 80 92 C 110 74, 152 74, 186 106" stroke="url(#shrekGoldSoft)" stroke-width="2.2" />
+              <path class="sig-draw-path sig-shrek-face" d="M 96 81 C 122 68, 154 68, 180 90" stroke="url(#shrekGoldSoft)" stroke-width="1.7" />
+              <path class="sig-draw-path sig-shrek-brows" d="M 60 103 C 68 95, 78 97, 86 114" stroke="#FFF5D8" stroke-width="4" />
+              <path class="sig-draw-path sig-shrek-brows" d="M 103 114 C 107 95, 126 86, 148 92 C 160 95, 169 102, 176 110" stroke="#FFF5D8" stroke-width="4.4" />
+              <path class="sig-draw-path sig-shrek-brows" d="M 111 99 L 114 91 M 122 93 L 126 86 M 135 92 L 140 86 M 149 95 L 154 90" stroke="#F5DA97" stroke-width="2.1" />
+              <g class="sig-shrek-pupils">
+                <path d="M 73 133 Q 84 131 96 138 Q 86 153 75 147 Z" fill="rgba(255, 245, 216, 0.2)" />
+                <ellipse cx="78" cy="140.5" rx="4.2" ry="6.2" fill="#090E1A" stroke="#FFF5D8" stroke-width="1.8" />
+                <circle cx="77" cy="138.2" r="1.5" fill="#FFF5D8" />
+                <path d="M 124 131 Q 140 128 156 134 Q 142 150 125 142 Z" fill="rgba(255, 245, 216, 0.24)" />
+                <ellipse cx="131" cy="136.5" rx="5.2" ry="6.6" fill="#090E1A" stroke="#FFF5D8" stroke-width="1.9" />
+                <circle cx="129.6" cy="134.2" r="1.8" fill="#FFF5D8" />
+              </g>
+              <path class="sig-draw-path sig-shrek-eyes" d="M 71 132 C 80 130, 89 132, 97 139" stroke="#FFF5D8" stroke-width="3.3" />
+              <path class="sig-draw-path sig-shrek-eyes" d="M 74 148 C 83 154, 91 152, 97 144" stroke="url(#shrekGoldPrimary)" stroke-width="2.5" />
+              <path class="sig-draw-path sig-shrek-eyes" d="M 73 154 C 83 161, 93 159, 100 151" stroke="url(#shrekGoldSoft)" stroke-width="1.8" />
+              <path class="sig-draw-path sig-shrek-eyes" d="M 119 124 C 134 116, 152 119, 166 131" stroke="url(#shrekGoldSoft)" stroke-width="2.2" />
+              <path class="sig-draw-path sig-shrek-eyes" d="M 122 131 C 134 127, 148 128, 158 135" stroke="#FFF5D8" stroke-width="3.5" />
+              <path class="sig-draw-path sig-shrek-eyes" d="M 124 143 C 135 151, 148 148, 156 137" stroke="url(#shrekGoldPrimary)" stroke-width="2.6" />
+              <path class="sig-draw-path sig-shrek-eyes" d="M 121 150 C 137 159, 154 155, 166 142" stroke="url(#shrekGoldSoft)" stroke-width="2" />
+              <path class="sig-draw-path sig-shrek-nose" d="M 103 148 C 94 156, 80 163, 78 178 C 76 194, 88 202, 106 202 C 122 202, 137 195, 138 182 C 139 170, 130 162, 118 158" stroke="url(#shrekGoldPrimary)" stroke-width="3.5" />
+              <path class="sig-draw-path sig-shrek-nose" d="M 88 166 C 98 162, 114 162, 126 168" stroke="url(#shrekGoldSoft)" stroke-width="1.9" />
+              <path class="sig-draw-path sig-shrek-nose" d="M 118 190 C 121 183, 130 183, 131 190 C 129 195, 120 196, 118 190 Z" stroke="#F5DA97" stroke-width="2.4" fill="rgba(9, 14, 26, 0.5)" />
+              <path class="sig-draw-path sig-shrek-nose" d="M 93 195 C 97 191, 102 192, 105 196" stroke="#F5DA97" stroke-width="2.2" />
+              <path class="sig-draw-path sig-shrek-mouth" d="M 104 234 C 128 232, 154 229, 176 227" stroke="#FFF5D8" stroke-width="3.3" />
+              <path class="sig-draw-path sig-shrek-mouth" d="M 146 186 C 166 196, 186 212, 194 232 C 197 241, 191 250, 182 254" stroke="url(#shrekGoldPrimary)" stroke-width="2.5" />
+              <path class="sig-draw-path sig-shrek-mouth" d="M 116 254 C 138 260, 162 259, 178 249" stroke="url(#shrekGoldSoft)" stroke-width="2" />
+              <path class="sig-draw-path sig-shrek-mouth" d="M 124 275 C 148 286, 176 286, 198 278" stroke="url(#shrekGoldSoft)" stroke-width="1.9" />
+              <path class="sig-draw-path sig-shrek-vest" d="M 122 284 C 144 306, 182 314, 222 300 C 262 286, 294 242, 314 176" stroke="url(#shrekGoldSoft)" stroke-width="2.6" stroke-dasharray="7 5" />
+              <path class="sig-draw-path sig-shrek-vest" d="M 67 166 C 52 214, 54 274, 72 332 L 88 370 L 146 378 L 160 328 C 132 306, 108 272, 92 228" stroke="url(#shrekGoldPrimary)" stroke-width="3" />
+              <path class="sig-draw-path sig-shrek-vest" d="M 314 166 C 336 164, 356 160, 368 158 C 354 220, 352 286, 366 364 L 244 382 L 210 326 C 254 298, 292 254, 314 198" stroke="url(#shrekGoldPrimary)" stroke-width="3" />
+              <path class="sig-draw-path sig-shrek-vest" d="M 144 334 C 162 340, 194 340, 224 328" stroke="#FFF5D8" stroke-width="3.6" />
+              <path class="sig-draw-path sig-shrek-vest" d="M 178 340 L 164 358 M 182 340 L 192 368" stroke="#FFF5D8" stroke-width="3.4" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="creator-caption">
+          <span class="creator-rule" aria-hidden="true"></span>
+          <span class="creator-label">سازنده سایت</span>
+          <span class="creator-rule" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer birthday-footer">
+      <div class="container">
+        <span class="footer-mark" aria-hidden="true">✦</span>
+        <p class="footer-text">تولدت مبارک، محدثه — باشد که سالِ پیشِ رویت پر از نور، آرامش و خاطره‌های ماندگار باشد.</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Shared Floating Music Player Dock (Hydrated by js/audio-manager.js) -->
+  <div id="musicDock" class="music-dock is-always-visible"></div>
+
+  <script src="js/night-canvas.js"></script>
+  <script src="js/sfx-engine.js"></script>
+  <script src="js/audio-manager.js"></script>
+  <script src="data/friends-messages.js"></script>
+  <script src="js/friends-carousel.js"></script>
+  <script src="js/creator-signature.js"></script>
+  <script src="js/birthday.js"></script>
+</body>
+</html>
